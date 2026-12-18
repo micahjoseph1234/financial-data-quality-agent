@@ -1,0 +1,6 @@
+pandas>=3.0
+pytest>=9.0
+langchain>=1.0
+langchain-core>=1.0
+langchain-ollama>=1.0
+langgraph>=1.0
